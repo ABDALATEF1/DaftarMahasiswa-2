@@ -122,6 +122,23 @@ Setiap file memiliki komentar detail dalam Bahasa Indonesia!
 
 ---
 
+## 📸 Screenshot Aplikasi
+
+### Halaman Home (Daftar Mahasiswa)
+Home Screen
+<img width="1920" height="1080" alt="Screenshot (251)" src="https://github.com/user-attachments/assets/1ac5f69d-ce91-478b-9640-a9b944a541f8" />
+
+### Halaman Detail Mahasiswa
+Detail Mahasiswa
+<img width="1920" height="1080" alt="Screenshot (250)" src="https://github.com/user-attachments/assets/2d2b5863-fc5c-457c-960f-ad3ea2e7ed94" />
+
+
+### Halaman Tambah Mahasiswa
+Tambah Mahasiswa
+<img width="1920" height="1080" alt="Screenshot (249)" src="https://github.com/user-attachments/assets/144dfe23-6998-4a29-888b-e05eb8e46a81" />
+
+---
+
 ## Referensi
 
 - [State and Jetpack Compose](https://developer.android.com/jetpack/compose/state)
